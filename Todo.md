@@ -9,7 +9,6 @@
 * Info structure
   * Adding channels
   * Creating from scratch
-  * 
 * Processing
   * Baselining
 * Manipulating data in place
@@ -17,3 +16,8 @@
   * Filtering
   * Applying a custom function
   * Acting on the raw data
+* Exporting
+  * arrays, dataframes, nitime,
+  * hdf5
+  * FIFF
+  * Opening in matlab etc
