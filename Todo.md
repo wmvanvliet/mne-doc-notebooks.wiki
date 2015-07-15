@@ -1,7 +1,7 @@
 * Importing data in MNE
 * Creating Raw from your own code (data you generate yourself)
 * Explanation of Raw, Epochs (*Chris H*)
-[] Manipulating data
++ Manipulating data
   * Indexing behavior
   * Dropping/Adding channels
   * Concatenating
