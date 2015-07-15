@@ -1,29 +1,28 @@
 * Importing data in MNE
  
-* Creating Raw from your own code (data you generate yourself)
-* Explanation of Raw, Epochs (*Chris H*)
+* Basics
+  - [x] Explanation of Raw, Epochs, Evoked
 * Manipulating data
-  - [ ] Indexing behavior
-  - [ ] Dropping/Adding channels
-  - [ ] Concatenating
-  - [ ] Adding
+  - [ ] Indexing behavior (~~Raw~~, Epochs, Evoked)
+  - [ ] Dropping/Adding channels (~~Raw~~, Epochs, Evoked)
+  - [ ] Concatenating (Raw, Epochs, Evoked)
+  - [ ] Create from scratch (~~Raw~~, ~~Epochs~~, ~~Evoked~~)
 * Info structure
-  - [ ] Adding channels
-  - [ ] Creating from scratch
+  - [ ] ~~Adding channels~~ - not worth implementing now
+  - [x] Creating from scratch (~~Raw~~, ~~Epochs~~, ~~Evoked~~)
 * Processing
   - [ ] Baselining
-* Manipulating data in place
-  - [x ] Baselining
-  - [ ] Filtering
-  - [ ] Applying a custom function
-  - [ ] Acting on the raw data
+  - [x] Filtering
+  - [x] Applying a custom function (Hilbert transform amp/phase)
+  - [ ] Acting on the raw data (Raw, Epochs, Evoked)
+* **Data I/O**
 * Exporting
   - [ ] arrays, dataframes, nitime,
   - [ ] hdf5
   - [ ] FIFF
   - [ ] Opening in matlab etc
-
-- [ ] test
-- [ ] test2
-  - [ ] test3
-- [x] test 4
+* Importing
+  - [ ] edf, bdf, gdf, etc
+  - [ ] fiff (~~Raw~~, Epochs, Evoked)
+  - [ ] hdf5
+* Visualization (maybe do this as we explain things in above tutorials)
