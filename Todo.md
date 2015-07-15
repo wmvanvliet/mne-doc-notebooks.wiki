@@ -21,3 +21,8 @@
   * hdf5
   * FIFF
   * Opening in matlab etc
+
+[ ] test
+[ ] test2
+  [ ] test3
+[*] test 4
