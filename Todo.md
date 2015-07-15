@@ -12,3 +12,8 @@
   * 
 * Processing
   * Baselining
+* Manipulating data in place
+  * Baselining
+  * Filtering
+  * Applying a custom function
+  * Acting on the raw data
