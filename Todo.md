@@ -22,7 +22,7 @@
   * FIFF
   * Opening in matlab etc
 
-[ ] test
-[ ] test2
-  [ ] test3
-[*] test 4
+- [ ] test
+- [ ] test2
+  - [ ] test3
+- [x] test 4
