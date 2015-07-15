@@ -1,26 +1,27 @@
 * Importing data in MNE
+ 
 * Creating Raw from your own code (data you generate yourself)
 * Explanation of Raw, Epochs (*Chris H*)
 * Manipulating data
-  [ ] Indexing behavior
-  [ ] Dropping/Adding channels
-  [ ] Concatenating
-  [.5] Adding
+  - [ ] Indexing behavior
+  - [ ] Dropping/Adding channels
+  - [ ] Concatenating
+  - [ ] Adding
 * Info structure
-  * Adding channels
-  * Creating from scratch
+  - [ ] Adding channels
+  - [ ] Creating from scratch
 * Processing
-  * Baselining
+  - [ ] Baselining
 * Manipulating data in place
-  * Baselining
-  * Filtering
-  * Applying a custom function
-  * Acting on the raw data
+  - [x ] Baselining
+  - [ ] Filtering
+  - [ ] Applying a custom function
+  - [ ] Acting on the raw data
 * Exporting
-  * arrays, dataframes, nitime,
-  * hdf5
-  * FIFF
-  * Opening in matlab etc
+  - [ ] arrays, dataframes, nitime,
+  - [ ] hdf5
+  - [ ] FIFF
+  - [ ] Opening in matlab etc
 
 - [ ] test
 - [ ] test2
