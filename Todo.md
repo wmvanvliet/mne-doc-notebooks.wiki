@@ -10,3 +10,5 @@
   * Adding channels
   * Creating from scratch
   * 
+* Processing
+  * Baselining
