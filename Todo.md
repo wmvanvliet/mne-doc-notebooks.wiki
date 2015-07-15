@@ -1,5 +1,3 @@
-* Importing data in MNE
- 
 * Basics
   - [x] Explanation of Raw, Epochs, Evoked
 * Manipulating data
