@@ -1,5 +1,6 @@
 * Basics
   - [x] Explanation of Raw, Epochs, Evoked
+  - [ ] Add explanation of attributes/fields to docstrings
 * Manipulating data
   - [ ] Indexing behavior (~~Raw~~, Epochs, Evoked)
   - [ ] Dropping/Adding channels (~~Raw~~, Epochs, Evoked)
@@ -8,6 +9,7 @@
 * Info structure
   - [ ] ~~Adding channels~~ - not worth implementing now
   - [x] Creating from scratch (~~Raw~~, ~~Epochs~~, ~~Evoked~~)
+  - [ ] Fields in docstring
 * Processing
   - [ ] Baselining
   - [x] Filtering
@@ -23,4 +25,9 @@
   - [ ] edf, bdf, gdf, etc
   - [ ] fiff (~~Raw~~, Epochs, Evoked)
   - [ ] hdf5
+
+# Future
 * Visualization (maybe do this as we explain things in above tutorials)
+* All data types
+  - [ ] SourceEstimate
+  - [ ] AverageTFR
