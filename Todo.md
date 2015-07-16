@@ -31,3 +31,8 @@
 * All data types
   - [ ] SourceEstimate
   - [ ] AverageTFR
+
+# Chapters to write
+
+ - [ ] Manual page about the statistics API
+ - [ ] Tutorial on raw to source estimate
