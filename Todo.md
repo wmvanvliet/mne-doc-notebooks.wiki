@@ -36,3 +36,6 @@
 
  - [ ] Manual page about the statistics API
  - [ ] Tutorial on raw to source estimate
+ - [ ] In-depth tutorial on a sample dataset.
+     - [ ] Stats in sensor and source space.
+     - [ ] Emulate a group study.
