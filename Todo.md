@@ -39,3 +39,4 @@
  - [ ] In-depth tutorial on a sample dataset.
      - [ ] Stats in sensor and source space.
      - [ ] Emulate a group study.
+ - [ ] Tutorial on covariance estimation and whitening
